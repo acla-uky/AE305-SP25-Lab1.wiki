@@ -96,6 +96,20 @@ THERE IS A PIC OF THIS TOO
 | Ceramic | 10*10^5 pF | 10.2*10^5 pF | Yes |
 | Ceramic | 22 pF | 320 pF | No |
 
+| Reading of DC power supply (V) | Reading with DMM on main (V) | % Error |
+| :--- | :---: | ---: |
+|1.5 | 1.472 | 1.87 |
+| 7 | 6.97 | .429 |
+| 12 | 11.99 | .0833 |
+| 3.3 | 3.391 | 2.758 |
+| 5 | 5.162 | 3.24 |
+| 12 | 11.98 | .167 |
+
+|    | Counting squares method | Moveable cursors method | Measurement features method | Fluke DMM method |
+| :--- | :---: | :---: | :---: | ---: |
+| Amplitude (V) | 21 | 20 | 19.8 | 7.14 |
+| Frequency (kHz) | 1.818 | 1.82815 | 1.804 | 1.8031 | 
+
 # Discussion - Ada
 What can learn from the results obtained, should include answers to the proposed questions, calculations, etc.
 
