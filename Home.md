@@ -25,14 +25,25 @@ The same process is essentially followed for each capacitor. The expected capaci
 
 Next, we measured the output of the FG and DCPS. The DMM was connected to the DCPS's main channel at 1.5V, 7.0V, and 12V. Then, the 12V port was measured. Lastly, the port was changed to the 3V/5V and we measured both signals. An image of the measurement made for the 12V port is shown below. 
 <img width="468" height="342" alt="image" src="https://github.com/user-attachments/assets/bffd4abf-023e-43c3-bd10-95b4680ce00b" />
-A caption needs to be added here.
+A CAPTION NEEDS TO BE ADDED HERE
 
+For the FG, we were able to apply four different methods to measure its output. To set it up, a 10 kohm was connected to the FG while it was set on a 2kHz sine wave with maximum amplitude. Three methods of measurement used the o-scope. First, "counting squares" was a method in where we arranged the sine graph to have an apex in a convenient spot on the graph, and counted the squares down to the trough of the curve. 
 
+Next, we used the cursors on the o-scope. There are vertical cursors used to measure the horizontal distance (time). The horizontal cursors measure the vertical distance (amplitude). The dial on the top left of the right side of the o-scope allowed us to position each cursor at the the peaks surrounding one period of the graph. 
+THERE ARE TWO PICS - ONE OF AMP AND ONE OF TIME BEING MEASURED
+
+Third, we were able to use the measurement features on the o-scope itself. On the picture below, the measured amplitude and frequency can be seen for channel 1. 
+PICTURE OF IT HERE
+
+Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM. 
+THERE IS A PIC OF THIS TOO
 
 # Results - Ada
 Data or outcome from the work, should include tables, plots, pictures, etc.
+
 # Discussion - Ada
 What can learn from the results obtained, should include answers to the proposed questions, calculations, etc.
+
 # Conclusion - Allison
 The most important things learned/derived from the lab and report, what you did, what you learned. 
 etc.
