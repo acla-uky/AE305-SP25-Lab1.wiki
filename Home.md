@@ -10,51 +10,78 @@ The materials used for this lab consisted of a digital multimeter (DMM), oscillo
 # Methods/Tests - Allison
 To begin, we measured and verified the quality of all resistance and capacitors. First, we used the resistor color code chart below to see what value should be represent an hour selection. Then, using the last color on each resistor and its own value, we calculated the acceptable range of resistance for each. Lastly, we used the DMM to measure each resistor by attaching the clamps to the resistor legs. This method can also be seen below as used on the 4.7M ohm resistor. 
 
-<img width="168" height="146" alt="image" src="https://github.com/user-attachments/assets/a2fa20cc-27bb-47cf-b40d-cc6ecbc135ea" />
-  <img src="<your_image_url.jpg" />
-Figure 1. The color code chart used to read resistor expected values as given in class
-  
-<img width="105" height="140" alt="image" src="https://github.com/user-attachments/assets/52efa5b2-7e90-4fc5-bfc2-6722dea89f31" />
-Figure 2. DMM to 4.7M ohm resistor connection
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4384937d-4356-47e2-baf4-312efc4332ab" /> 
+  <br>
+  <em>Figure 1. The color code chart used to read resistor expected values as given in class.</em>
+</p>
+
+<p align="center">
+  <img width="280" height="315" alt="image" src="https://github.com/user-attachments/assets/bcf9e45a-ccba-4868-9342-5f2f62f73c29"/> 
+  <br>
+  <em>
+Figure 2. DMM to 4.7M ohm resistor connection.</em>
+</p>
+
 
 The same process is essentially followed for each capacitor. The expected capacitance and intolerance are printed on each capacitor. The DMM was used to measure the actual capacitance and the determine if the element is in acceptable condition or not. The pictures below show this measurement process on one ceramic and on the electrolytic capacitor. It was noted that the direction of connection to the DMM did not matter for the electrolytic capacitor. Measured the output of the FG in DC PS.
 
-<img width="140" height="186" alt="image" src="https://github.com/user-attachments/assets/a427b0f9-40e0-4bc9-873f-84e5d50bc526" />
+<p align="center">
+  <img width="280" height="315" alt="image" src="https://github.com/user-attachments/assets/5904d9a5-b42d-4543-812a-116ae2e80669" 
+  <br>
+  <em> 
+  <br>Figure 3. The connection of DMM to ceramic capacitor.</em>
+</p>
 
-<img width="140" height="188" alt="image" src="https://github.com/user-attachments/assets/24694d65-4641-4ad7-87d9-06f431de4adc" />
+<p align="center">
+  <img width="280" height="315" alt="image" src= "https://github.com/user-attachments/assets/98efb96e-142b-436c-8da2-7cbf14ec2e8f" 
+  <br>
+  <em>
+  <br> Figure 4. The connection of DMM to electrolytic capacitor. </em>
+</p>
+
 
 Next, we measured the output of the FG and DCPS. The DMM was connected to the DCPS's main channel at 1.5V, 7.0V, and 12V. Then, the 12V port was measured. Lastly, the port was changed to the 3V/5V and we measured both signals. An image of the measurement made for the 12V port is shown below. 
-<img width="468" height="342" alt="image" src="https://github.com/user-attachments/assets/bffd4abf-023e-43c3-bd10-95b4680ce00b" />
-A CAPTION NEEDS TO BE ADDED HERE
+
+<p align="center">
+  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/b7b4a648-179c-45b4-bd37-715c8853b7eb" 
+  <br>
+  <em>
+  <br> Figure 5. DMM connection to DCPS </em>
+</p>
 
 For the FG, we were able to apply four different methods to measure its output. To set it up, a 10 kohm was connected to the FG while it was set on a 2kHz sine wave with maximum amplitude. Three methods of measurement used the o-scope. First, "counting squares" was a method in where we arranged the sine graph to have an apex in a convenient spot on the graph, and counted the squares down to the trough of the curve. 
 
 Next, we used the cursors on the o-scope. There are vertical cursors used to measure the horizontal distance (time). The horizontal cursors measure the vertical distance (amplitude). The dial on the top left of the right side of the o-scope allowed us to position each cursor at the the peaks surrounding one period of the graph. 
-THERE ARE TWO PICS - ONE OF AMP AND ONE OF TIME BEING MEASURED
+
+<p align="center">
+  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/07407350-ecbc-4860-b182-94f9087c1855" 
+  <br>
+  <em>
+  <br> Figure 6. Measurement of amplitude on o-scope. </em>
+</p>
+
+<p align="center">
+  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/373090ee-c631-4932-9972-5ffade7bf33c" 
+  <br>
+  <em>
+  <br> Figure 7. Measurement of time on o-scope. </em>
+</p>
 
 Third, we were able to use the measurement features on the o-scope itself. On the picture below, the measured amplitude and frequency can be seen for channel 1. 
-PICTURE OF IT HERE
+
+<p align="center">
+  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/afe7b019-65c0-41dd-8328-3d403f6a4d64" 
+  <br>
+  <em>
+  <br> Figure 8. The front of the o-scope showing where the measurements are listed on the instrument. </em>
+</p>
 
 Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM. 
 THERE IS A PIC OF THIS TOO
 
 # Results - Ada
 Data or outcome from the work, should include tables, plots, pictures, etc.
-
-| Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? |
-| :--- | :---: | :---: | :---: | :---: | ---: |
-|Brown black orange gold | 10*10^3 ohm +/- 5% | 9500 ohm | 10500 ohm | 10330 ohm | Yes |
-|Blue grey red silver | 68*10^2 ohm +/- 10% | 6120 ohm | 7480 ohm | 7310 ohm | Yes |
-|Yellow purple green gold | 4.7*10^6 ohm +/- 5% | 4.465*10^6 ohm | 4.935*10^6 ohm | 4.892*10^6 ohm | Yes |
-|Red red gold gold | 2.2 ohm +/- 5% | 2.09 ohm | 2.31 ohm | 2.3 ohm | Yes |
-
-
-| Capacitor type | Expected capacitance | Measured capacitance | Does the instrument agree? |
-| :--- | :---: | :---: | ---: |
-| Electrolytic | 100 uF | 102 uF | Yes |
-| Ceramic | 10*10^3 pF | 10*10^3 pF | Yes |
-| Ceramic | 10*10^5 pF | 10.2*10^5 pF | Yes |
-| Ceramic | 22 pF | 320 pF | No |
 
 # Discussion - Ada
 What can learn from the results obtained, should include answers to the proposed questions, calculations, etc.
