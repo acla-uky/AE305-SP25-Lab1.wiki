@@ -2,10 +2,10 @@
 # Lab 1 – Knowing your Instruments
 By: Ada Lasley and Allison Lundy
 # Introduction - Allison
-The primary purpose of this lab was to learn or, more likely, revisit how to use the measurement instrumentation that will be important in the upcoming labs of this semester. The work performed in lab consisted of using these devices on multiple passive circuit elements. This allowed for the proper procedure of each device to be learned or reviewed and for a discussion of appropriate tolerances to be considered. A familiarity with each device was established as an outcome of this lab. While completed outside of lab time and independently, this lab also include the creation of the GitHub account that will be necessary for lab reports in this class.
+The primary purpose of this lab was to learn or, more likely, revisit how to use the measurement instrumentation that will be important in the upcoming labs of this semester. The work performed in lab consisted of using these devices on multiple passive circuit elements. This allowed for the proper procedure of each device to be learned or reviewed and for a discussion of appropriate tolerances to be considered. A familiarity with each device was established as an outcome of this lab. While completed outside of lab time and independently, this lab also include the creation of the GitHub account that will be necessary for lab reports in this class. This section of the lab is not commented on in this report. 
 
 # Materials - Allison
-The materials used for this lab consisted of a digital multimeter (DMM), oscilloscope (o-scope). function generator (FG), direct current power supply (DCPS), 4 resistors, 1 electrolytic capacitor, and 3 ceramic capacitors. 
+The materials used for this lab consisted of a digital multimeter (DMM), oscilloscope (o-scope), function generator (FG), direct current power supply (DCPS), 4 resistors, 1 electrolytic capacitor, and 3 ceramic capacitors. 
 
 # Methods/Tests - Allison
 To begin, we measured and verified the quality of all resistance and capacitors. First, we used the resistor color code chart below to see what value should be represent an hour selection. Then, using the last color on each resistor and its own value, we calculated the acceptable range of resistance for each. Lastly, we used the DMM to measure each resistor by attaching the clamps to the resistor legs. This method can also be seen below as used on the 4.7M ohm resistor. 
@@ -24,7 +24,7 @@ Figure 2. DMM to 4.7M ohm resistor connection.</em>
 </p>
 
 
-The same process is essentially followed for each capacitor. The expected capacitance and intolerance are printed on each capacitor. The DMM was used to measure the actual capacitance and the determine if the element is in acceptable condition or not. The pictures below show this measurement process on one ceramic and on the electrolytic capacitor. It was noted that the direction of connection to the DMM did not matter for the electrolytic capacitor. Measured the output of the FG in DC PS.
+The same process is essentially followed for each capacitor. The expected capacitance is printed on each capacitor. The DMM was used to measure the actual capacitance and the determine if the element is in acceptable condition or not based on an exact comparison to its expected value. The pictures below show this measurement process on one ceramic and on the electrolytic capacitor. It was noted that the direction of connection to the DMM did not matter for the electrolytic capacitor. 
 
 <p align="center">
   <img width="280" height="315" alt="image" src="https://github.com/user-attachments/assets/5904d9a5-b42d-4543-812a-116ae2e80669" 
@@ -55,14 +55,14 @@ For the FG, we were able to apply four different methods to measure its output. 
 Next, we used the cursors on the o-scope. There are vertical cursors used to measure the horizontal distance (time). The horizontal cursors measure the vertical distance (amplitude). The dial on the top left of the right side of the o-scope allowed us to position each cursor at the the peaks surrounding one period of the graph. 
 
 <p align="center">
-  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/07407350-ecbc-4860-b182-94f9087c1855" 
+  <img width="380" height="355" alt="image" src= "https://github.com/user-attachments/assets/07407350-ecbc-4860-b182-94f9087c1855" 
   <br>
   <em>
   <br> Figure 6. Measurement of amplitude on o-scope. </em>
 </p>
 
 <p align="center">
-  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/373090ee-c631-4932-9972-5ffade7bf33c" 
+  <img width="380" height="365" alt="image" src= "https://github.com/user-attachments/assets/373090ee-c631-4932-9972-5ffade7bf33c" 
   <br>
   <em>
   <br> Figure 7. Measurement of time on o-scope. </em>
@@ -77,8 +77,15 @@ Third, we were able to use the measurement features on the o-scope itself. On th
   <br> Figure 8. The front of the o-scope showing where the measurements are listed on the instrument. </em>
 </p>
 
-Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM. 
-THERE IS A PIC OF THIS TOO
+Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM, and the voltage measured was recorded. 
+
+<p align="center">
+  <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/9811ddde-3a73-4d66-9613-a6ca6ecfae06" 
+  <br>
+  <em>
+  <br> Figure 9. The connection of DMM to o-scope. </em>
+</p>
+
 
 # Results - Ada
 | Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? |
