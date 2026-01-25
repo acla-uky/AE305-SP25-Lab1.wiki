@@ -41,6 +41,21 @@ THERE IS A PIC OF THIS TOO
 # Results - Ada
 Data or outcome from the work, should include tables, plots, pictures, etc.
 
+| Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? |
+| :--- | :---: | :---: | :---: | :---: | ---: |
+|Brown black orange gold | 10*10^3 ohm +/- 5% | 9500 ohm | 10500 ohm | 10330 ohm | Yes |
+|Blue grey red silver | 68*10^2 ohm +/- 10% | 6120 ohm | 7480 ohm | 7310 ohm | Yes |
+|Yellow purple green gold | 4.7*10^6 ohm +/- 5% | 4.465*10^6 ohm | 4.935*10^6 ohm | 4.892*10^6 ohm | Yes |
+|Red red gold gold | 2.2 ohm +/- 5% | 2.09 ohm | 2.31 ohm | 2.3 ohm | Yes |
+
+
+| Capacitor type | Expected capacitance | Measured capacitance | Does the instrument agree? |
+| :--- | :---: | :---: | ---: |
+| Electrolytic | 100 uF | 102 uF | Yes |
+| Ceramic | 10*10^3 pF | 10*10^3 pF | Yes |
+| Ceramic | 10*10^5 pF | 10.2*10^5 pF | Yes |
+| Ceramic | 22 pF | 320 pF | No |
+
 # Discussion - Ada
 What can learn from the results obtained, should include answers to the proposed questions, calculations, etc.
 
