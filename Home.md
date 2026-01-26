@@ -88,13 +88,17 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 
 
 # Results - Ada
-| Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? |
-| :--- | :---: | :---: | :---: | :---: | ---: |
-|Brown black orange gold | 10*10^3 ohm +/- 5% | 9500 ohm | 10500 ohm | 10330 ohm | Yes |
-|Blue grey red silver | 68*10^2 ohm +/- 10% | 6120 ohm | 7480 ohm | 7310 ohm | Yes |
-|Yellow purple green gold | 4.7*10^6 ohm +/- 5% | 4.465*10^6 ohm | 4.935*10^6 ohm | 4.892*10^6 ohm | Yes |
-|Red red gold gold | 2.2 ohm +/- 5% | 2.09 ohm | 2.31 ohm | 2.3 ohm | Yes |
 
+Measuring the resistance each of the four resistors using the Fluke DMM, we found that each resistor did lay within their tolerances both with and without taking into consideration the .1 ohm resistance between the positive and negative ends of the digital multimeter. 
+
+| Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? | Resistance without wire | Within tolerance? |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---: |
+|Brown black orange gold | 10000 ohm +/- 5% | 9500 ohm | 10500 ohm | 10330 ohm | Yes | 10329.9 ohm | Yes |
+|Blue grey red silver | 6800 ohm +/- 10% | 6120 ohm | 7480 ohm | 7310 ohm | Yes | 7309.9 ohm | Yes |
+|Yellow purple green gold | 4.7*10^6 ohm +/- 5% | 4.465*10^6 ohm | 4.935*10^6 ohm | 4.892*10^6 ohm | Yes | 4.892*10^6 ohm | Yes |
+|Red red gold gold | 2.2 ohm +/- 5% | 2.09 ohm | 2.31 ohm | 2.3 ohm | Yes | 2.2 ohm | Yes |
+
+When measuring the capacitance of the four capacitors, we found that the 22 pF capacitor was the only one where the DMM reading did not align with the expected capacitance of the component.
 
 | Capacitor type | Expected capacitance | Measured capacitance | Does the instrument agree? |
 | :--- | :---: | :---: | ---: |
@@ -102,6 +106,8 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 | Ceramic | 10*10^3 pF | 10*10^3 pF | Yes |
 | Ceramic | 10*10^5 pF | 10.2*10^5 pF | Yes |
 | Ceramic | 22 pF | 320 pF | No |
+
+Each of the set voltages of the D.C Power Supply were measured with the DMM to compare values.
 
 | Reading of DC power supply (V) | Reading with DMM on main (V) | % Error |
 | :--- | :---: | ---: |
@@ -111,6 +117,8 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 | 3.3 | 3.391 | 2.758 |
 | 5 | 5.162 | 3.24 |
 | 12 | 11.98 | .167 |
+
+Using the counting squares method, the cursors, the built-in measurement features, and the DMM, we measured the amplitude and frequency of the 2 kHz sine wave.
 
 |    | Counting squares method | Moveable cursors method | Measurement features method | Fluke DMM method |
 | :--- | :---: | :---: | :---: | ---: |
