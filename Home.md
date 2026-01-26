@@ -91,6 +91,7 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 
 Measuring the resistance each of the four resistors using the Fluke DMM, we found that each resistor did lay within their tolerances both with and without taking into consideration the .1 ohm resistance between the positive and negative ends of the digital multimeter. 
 
+**Table 1: Resistance Values**
 | Color code and measured resistance | Expected resistance | Minimum Values Given Tolerance | Maximum Values Given Tolerance | Measured Resistance | Within tolerance? | Resistance without wire | Within tolerance? |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---: |
 |Brown black orange gold | 10000 ohm +/- 5% | 9500 ohm | 10500 ohm | 10330 ohm | Yes | 10329.9 ohm | Yes |
@@ -100,6 +101,7 @@ Measuring the resistance each of the four resistors using the Fluke DMM, we foun
 
 When measuring the capacitance of the four capacitors, we found that the 22 pF capacitor was the only one where the DMM reading did not align with the expected capacitance of the component.
 
+**Table 2: Capacitance Values**
 | Capacitor type | Expected capacitance | Measured capacitance | Does the instrument agree? |
 | :--- | :---: | :---: | ---: |
 | Electrolytic | 100 uF | 102 uF | Yes |
@@ -109,6 +111,7 @@ When measuring the capacitance of the four capacitors, we found that the 22 pF c
 
 Each of the set voltages of the D.C Power Supply were measured with the DMM to compare values.
 
+**Table 3: DC Power Supply Values**
 | Reading of DC power supply (V) | Reading with DMM on main (V) | % Error |
 | :--- | :---: | ---: |
 |1.5 | 1.472 | 1.87 |
@@ -120,13 +123,25 @@ Each of the set voltages of the D.C Power Supply were measured with the DMM to c
 
 Using the counting squares method, the cursors, the built-in measurement features, and the DMM, we measured the amplitude and frequency of the 2 kHz sine wave.
 
+**Table 4: Function Generator Measurements**
 |    | Counting squares method | Moveable cursors method | Measurement features method | Fluke DMM method |
 | :--- | :---: | :---: | :---: | ---: |
 | Amplitude (V) | 21 | 20 | 19.8 | 7.14 |
 | Frequency (kHz) | 1.818 | 1.82815 | 1.804 | 1.8031 | 
 
 # Discussion - Ada
-What can learn from the results obtained, should include answers to the proposed questions, calculations, etc.
+
+Measuring the resistance each of the four resistors using the Fluke DMM, we found that each resistor did lay within tolerance both with and without taking into consideration the .1 ohm resistance of the digital multimeter as seen in Table 1. When measuring the capacitors, however, we observed that the DMM reading of the 22 pF did not align with the expected capacitance, instead reading as 320 pF as shown in Table 2. When we measured the capacitance of the empty leads, it read as 320 pF—so taking an accurate measurement of the tiny capacitor would be impossible, given that capacitors in parallel add and the large capacitance of the empty leads would entirely swallow the smaller value of the measured component. Interestingly, when we measured the capacitance of the electrolytic capacitor using the DMM, it read the same from both ends, showing that lead position does not effect the measured value of the capacitor.
+
+When we measured the voltage output of the DC power supply with the DMM, the measurements generally agreed with each other but did not read as the same exact voltages, with a maximum of 3.24% error being observed as shown in Table 3. One possible reason for this discrepancy is the fact that the wires, being imperfect real wires, will have some inherent resistance of their own, leading to a slightly lower voltage being read on the DMM. However, the second and third smallest voltages that we measured, 3.3 V and 5 V on the power supply, had a DMM reading higher than the stated value on the power supply, meaning that some other source of error is at play here. One potential explanation could be that the power supply itself is outputting a higher voltage on its 3.3 V and 5 V outputs only, which share a trait of being voltages that were selected using the pre-set output switch on the back of the device and output through Aux 1 instead of instead of being set with the voltage knob or read with Aux 2. 
+
+When using the four different methods for reading the amplitude and frequency of the 2 kHz sine wave on the function generator, the reading for the frequency generally stayed constant throughout all of them as seen in Table 4. However, for the amplitude, the DMM read a voltage of 7.14 where every other method measured roughly 20 V. This is due to the fact that the digital multimeter we were using was specifically a Root Mean Square multimeter, which is not designed to measure the maximum amplitude since the majority of use cases for a multimeter are more interested in the power delivered, which is determined through the root mean squared. The root mean squared of a sinusoidal wave is (sqrt(2))^-1, which is .707 of the function’s maximum amplitude, and because it is squared, all positive. Keeping this in mind, the amplitude reading of 7.14 makes a lot more sense—(20)*(.707)/2 = 7.07, which is much closer to the DMM’s read value.
+
+
+FINISH ONLINE GITHUB PART IN MORNIGN
+
+ 
+
 
 # Conclusion - Allison
 The most important things learned/derived from the lab and report, what you did, what you learned. 
