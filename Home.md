@@ -119,6 +119,10 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 | Amplitude (V) | 21 | 20 | 19.8 | 7.14 |
 | Frequency (kHz) | 1.818 | 1.82815 | 1.804 | 1.8031 | 
 
+In preparation for the submission of this lab, each group member made a practice repository using the GitHub "Hello World" tutorial. The finished practice repositories are linked below:
+https://github.com/acla-uky/hello-world
+
+
 # Discussion
 
 Measuring the resistance each of the four resistors using the Fluke DMM, we found that each resistor did lay within tolerance, as seen in Table 1, both with and without taking into consideration the .1 ohm resistance of the digital multimeter. When measuring the capacitors, however, we observed that the DMM reading of the 22 pF capacitor did not align with the expected capacitance, instead reading as 320 pF as shown in Table 2. When we measured the capacitance of the empty leads, that read as 320 pF—so taking an accurate measurement of the tiny capacitor would be impossible with this tool, given that capacitors in parallel add and the large capacitance of the empty leads would entirely swallow the smaller value of the measured component. Interestingly, when we measured the capacitance of the electrolytic capacitor using the DMM, it read the same from both ends, showing that lead position does not affect the measured value of the capacitor.
