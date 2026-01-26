@@ -73,7 +73,7 @@ Third, we were able to use the measurement features on the o-scope itself. On th
   <br> Figure 7. The front of the o-scope showing where the measurements are listed on the instrument. </em>
 </p>
 
-Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM, and the voltage measured was recorded. 
+Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM, and the amplitude (voltage) and frequency were measured and recorded. 
 
 <p align="center">
   <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/9811ddde-3a73-4d66-9613-a6ca6ecfae06" 
