@@ -137,8 +137,7 @@ Following the equipment section of this lab, our group created our GitHub accoun
 
 
 # Conclusion - Allison
-The most important things learned/derived from the lab and report, what you did, what you learned. 
-etc.
+There were several things we gathered from this lab that we felt were important. The first of these is what we consider as acceptable quality for any element we use. When determining the expected versus actual value of the sisters and capacitors, tolerance defined a line for an element was "good" or not. This was a great reminder that we need to be aware of our tolerance and choosing parts for our future circuits because it might make a difference in what the outcome is. We also realized that the connection of wires played a role in what values we were measuring. They have a resistance of their own that may shift the measured value of a resistor away from its actual capability. Lastly, we learned that the DMM we use measures voltage on a root mean square, so if we choose to use this measurement method in the future, we need to account the difference in expectation based on the other methods. All in all, this lab completed the initial purpose of allowing us to refamiliarize ourselves with common instrumentation, and it will certainly be applied to the future labs of this class.
 
 
 
