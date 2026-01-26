@@ -10,19 +10,13 @@ The primary purpose of this lab was to learn or, more likely, revisit how to use
 The materials used for this lab consisted of a digital multimeter (DMM), oscilloscope (o-scope), function generator (FG), direct current power supply (DCPS), 4 resistors, 1 electrolytic capacitor, and 3 ceramic capacitors. 
 
 # Methods/Tests 
-To begin, we measured and verified the quality of all resistance and capacitors. First, we used the resistor color code chart below to see what value should be represent an hour selection. Then, using the last color on each resistor and its own value, we calculated the acceptable range of resistance for each. Lastly, we used the DMM to measure each resistor by attaching the clamps to the resistor legs. This method can also be seen below as used on the 4.7M ohm resistor. 
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4384937d-4356-47e2-baf4-312efc4332ab" /> 
-  <br>
-  <em>Figure 1. The color code chart used to read resistor expected values as given in class.</em>
-</p>
+To begin, we measured and verified the quality of all resistance and capacitors. First, we used the resistor color code chart provided in class via the lab manual to see what value should be represent an hour selection. Then, using the last color on each resistor and its own value, we calculated the acceptable range of resistance for each. Lastly, we used the DMM to measure each resistor by attaching the clamps to the resistor legs. This method can also be seen below as used on the 4.7M ohm resistor. 
 
 <p align="center">
   <img width="280" height="315" alt="image" src="https://github.com/user-attachments/assets/bcf9e45a-ccba-4868-9342-5f2f62f73c29"/> 
   <br>
   <em>
-Figure 2. DMM to 4.7M ohm resistor connection.</em>
+Figure 1. DMM to 4.7M ohm resistor connection.</em>
 </p>
 
 
@@ -32,14 +26,14 @@ The same process is essentially followed for each capacitor. The expected capaci
   <img width="280" height="315" alt="image" src="https://github.com/user-attachments/assets/5904d9a5-b42d-4543-812a-116ae2e80669" 
   <br>
   <em> 
-  <br>Figure 3. The connection of DMM to ceramic capacitor.</em>
+  <br>Figure 2. The connection of DMM to ceramic capacitor.</em>
 </p>
 
 <p align="center">
   <img width="280" height="315" alt="image" src= "https://github.com/user-attachments/assets/98efb96e-142b-436c-8da2-7cbf14ec2e8f" 
   <br>
   <em>
-  <br> Figure 4. The connection of DMM to electrolytic capacitor. </em>
+  <br> Figure 3. The connection of DMM to electrolytic capacitor. </em>
 </p>
 
 
@@ -49,7 +43,7 @@ Next, we measured the output of the FG and DCPS. The DMM was connected to the DC
   <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/b7b4a648-179c-45b4-bd37-715c8853b7eb" 
   <br>
   <em>
-  <br> Figure 5. DMM connection to DCPS </em>
+  <br> Figure 4. DMM connection to DCPS </em>
 </p>
 
 For the FG, we were able to apply four different methods to measure its output. To set it up, a 10 kohm was connected to the FG while it was set on a 2kHz sine wave with maximum amplitude. Three methods of measurement used the o-scope. First, "counting squares" was a method in where we arranged the sine graph to have an apex in a convenient spot on the graph, and counted the squares down to the trough of the curve. 
@@ -60,14 +54,14 @@ Next, we used the cursors on the o-scope. There are vertical cursors used to mea
   <img width="380" height="355" alt="image" src= "https://github.com/user-attachments/assets/07407350-ecbc-4860-b182-94f9087c1855" 
   <br>
   <em>
-  <br> Figure 6. Measurement of amplitude on o-scope. </em>
+  <br> Figure 5. Measurement of amplitude on o-scope. </em>
 </p>
 
 <p align="center">
   <img width="380" height="365" alt="image" src= "https://github.com/user-attachments/assets/373090ee-c631-4932-9972-5ffade7bf33c" 
   <br>
   <em>
-  <br> Figure 7. Measurement of time on o-scope. </em>
+  <br> Figure 6. Measurement of time on o-scope. </em>
 </p>
 
 Third, we were able to use the measurement features on the o-scope itself. On the picture below, the measured amplitude and frequency can be seen for channel 1. 
@@ -76,7 +70,7 @@ Third, we were able to use the measurement features on the o-scope itself. On th
   <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/afe7b019-65c0-41dd-8328-3d403f6a4d64" 
   <br>
   <em>
-  <br> Figure 8. The front of the o-scope showing where the measurements are listed on the instrument. </em>
+  <br> Figure 7. The front of the o-scope showing where the measurements are listed on the instrument. </em>
 </p>
 
 Lastly, the DMM was connected directly to the resistor on the FG via the clamps of the DMM, and the voltage measured was recorded. 
@@ -85,7 +79,7 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
   <img width="380" height="315" alt="image" src= "https://github.com/user-attachments/assets/9811ddde-3a73-4d66-9613-a6ca6ecfae06" 
   <br>
   <em>
-  <br> Figure 9. The connection of DMM to o-scope. </em>
+  <br> Figure 8. The connection of DMM to o-scope. </em>
 </p>
 
 
