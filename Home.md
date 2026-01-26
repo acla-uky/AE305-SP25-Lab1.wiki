@@ -120,7 +120,10 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 | Frequency (kHz) | 1.818 | 1.82815 | 1.804 | 1.8031 | 
 
 In preparation for the submission of this lab, each group member made a practice repository using the GitHub "Hello World" tutorial. The finished practice repositories are linked below:
+<br>
 https://github.com/acla-uky/hello-world
+<br>
+https://github.com/allison-lundy/hello-world
 
 
 # Discussion
