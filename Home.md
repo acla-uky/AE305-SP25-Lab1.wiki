@@ -1,13 +1,15 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2026
 # Lab 1 – Knowing your Instruments
 By: Ada Lasley and Allison Lundy
-# Introduction - Allison
+
+Submitted 1/26/2026
+# Introduction
 The primary purpose of this lab was to learn or, more likely, revisit how to use the measurement instrumentation that will be important in the upcoming labs of this semester. The work performed in lab consisted of using these devices on multiple passive circuit elements. This allowed for the proper procedure of each device to be learned or reviewed and for a discussion of appropriate tolerances to be considered. A familiarity with each device was established as an outcome of this lab. While completed outside of lab time and independently, this lab also include the creation of the GitHub account that will be necessary for lab reports in this class. This section of the lab is not commented on in this report. 
 
-# Materials - Allison
+# Materials 
 The materials used for this lab consisted of a digital multimeter (DMM), oscilloscope (o-scope), function generator (FG), direct current power supply (DCPS), 4 resistors, 1 electrolytic capacitor, and 3 ceramic capacitors. 
 
-# Methods/Tests - Allison
+# Methods/Tests 
 To begin, we measured and verified the quality of all resistance and capacitors. First, we used the resistor color code chart below to see what value should be represent an hour selection. Then, using the last color on each resistor and its own value, we calculated the acceptable range of resistance for each. Lastly, we used the DMM to measure each resistor by attaching the clamps to the resistor legs. This method can also be seen below as used on the 4.7M ohm resistor. 
 
 <p align="center">
@@ -87,7 +89,7 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 </p>
 
 
-# Results - Ada
+# Results
 
  Cable resistance of DMM: 0.1 ohm
 
@@ -123,7 +125,7 @@ Lastly, the DMM was connected directly to the resistor on the FG via the clamps 
 | Amplitude (V) | 21 | 20 | 19.8 | 7.14 |
 | Frequency (kHz) | 1.818 | 1.82815 | 1.804 | 1.8031 | 
 
-# Discussion - Ada
+# Discussion
 
 Measuring the resistance each of the four resistors using the Fluke DMM, we found that each resistor did lay within tolerance, as seen in Table 1, both with and without taking into consideration the .1 ohm resistance of the digital multimeter. When measuring the capacitors, however, we observed that the DMM reading of the 22 pF capacitor did not align with the expected capacitance, instead reading as 320 pF as shown in Table 2. When we measured the capacitance of the empty leads, that read as 320 pF—so taking an accurate measurement of the tiny capacitor would be impossible with this tool, given that capacitors in parallel add and the large capacitance of the empty leads would entirely swallow the smaller value of the measured component. Interestingly, when we measured the capacitance of the electrolytic capacitor using the DMM, it read the same from both ends, showing that lead position does not affect the measured value of the capacitor.
 
@@ -133,10 +135,7 @@ When using the four different methods for reading the amplitude and frequency of
 
 Following the equipment section of this lab, our group created our GitHub accounts
 
- 
-
-
-# Conclusion - Allison
+# Conclusion
 There were several things we gathered from this lab that we felt were important. The first of these is what we consider as acceptable quality for any element we use. When determining the expected versus actual value of the sisters and capacitors, tolerance defined a line for an element was "good" or not. This was a great reminder that we need to be aware of our tolerance and choosing parts for our future circuits because it might make a difference in what the outcome is. We also realized that the connection of wires played a role in what values we were measuring. They have a resistance of their own that may shift the measured value of a resistor away from its actual capability. Lastly, we learned that the DMM we use measures voltage on a root mean square, so if we choose to use this measurement method in the future, we need to account the difference in expectation based on the other methods. All in all, this lab completed the initial purpose of allowing us to refamiliarize ourselves with common instrumentation, and it will certainly be applied to the future labs of this class.
 
 
